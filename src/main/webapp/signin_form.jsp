@@ -1,0 +1,23 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<form 
+		action="/NewMemPjt/signin_conform.mem"
+		method="post">
+		
+		<input type="text" name="memId"  placeholder="Input new member ID!!"><br>
+		<input type="password" name="memPw" placeholder="Input new member PW!!"><br>
+		<input type="submit" value="SIGNIN">
+		<input type="reset" value="RESET">
+		
+	</form>
+
+</body>
+</html>
